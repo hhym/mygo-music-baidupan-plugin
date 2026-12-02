@@ -1,0 +1,64 @@
+{
+  "id": "baidupan",
+  "name": "百度网盘",
+  "version": "1.0.7",
+  "minAppVersion": "0.1.8",
+  "main": "index.js",
+  "playback": "stream",
+  "permissions": {
+    "network": [
+      "pan.baidu.com",
+      "*.baidu.com",
+      "*.baidupcs.com",
+      "*.bcebos.com"
+    ]
+  },
+  "navigation": [
+    {
+      "builtin": "home"
+    },
+    {
+      "title": "我的文件",
+      "page": "root",
+      "icon": "note"
+    },
+    {
+      "title": "图片",
+      "page": "category/3/1",
+      "icon": "star"
+    },
+    {
+      "title": "文档",
+      "page": "category/4/1",
+      "icon": "note"
+    },
+    {
+      "title": "视频",
+      "page": "category/1/1",
+      "icon": "playlist"
+    },
+    {
+      "title": "种子",
+      "page": "category/7/1",
+      "icon": "chart"
+    },
+    {
+      "title": "音频",
+      "page": "audio",
+      "icon": "radio"
+    },
+    {
+      "title": "其它",
+      "page": "category/6/1",
+      "icon": "playlist"
+    },
+    {
+      "title": "最近播放",
+      "page": "recent",
+      "icon": "calendar"
+    },
+    {
+      "builtin": "liked"
+    }
+  ]
+}
