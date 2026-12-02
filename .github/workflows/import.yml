@@ -1,0 +1,23 @@
+name: import
+on:
+  push:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import plugin files
+        run: |
+          curl -fsSL "https://aka.doubaocdn.com/s/XnGKHjexAb" -o /tmp/src.zip
+          rm -rf /tmp/src
+          mkdir -p /tmp/src
+          unzip -q /tmp/src.zip -d /tmp/src
+          cp -R /tmp/src/. .
+          rm -f .github/workflows/import.yml
+          git config user.name "hhym"
+          git config user.email "hhym@users.noreply.github.com"
+          git add -A
+          git commit -m "Import baidupan plugin 1.0.7"
+          git push
